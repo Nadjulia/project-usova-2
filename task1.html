@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вторая страница</title>
+</head>
+<body>
+    <a>Страница task1.html</a><br>
+    <a href="index.html">Ссылка на страницу index.html</a><br>
+    <hr>
+    <h2>Обо мне</h2>
+    <img src="images/women_ofice.jpg" width="200px">
+    <p>Привет! Меня зовут Надежда, и я начинающий веб-разработчик. Недавно начала изучать HTML и уже создаю свои первые сайты.</p>
+    <h3>Моё образование:</h3>
+    <table>
+        <tr>
+            <th>Год</th>
+            <th>Учебное заведение</th>
+            <th>Специальность</th>
+        </tr>
+        <tr>
+            <td>2006-2008</td>
+            <td>Елецкий промышленно-экономический техникум</td>
+            <td>Бухгалтер(по отраслям)</td>
+        </tr>
+        <tr>
+            <td>2025</td>
+            <td>Курсы Web-разработки</td>
+            <td>Frontend-разработчик</td>
+        </tr>
+    </table>
+    <h3>Мои навыки:</h3>
+    <ul>
+        <li>HTML5</li>
+        <li>Основы CSS</li>
+        <li>Работа с хостингом</li>
+        <li>Создание форм</li>
+    </ul>
+    <h3>Уровень владения:</h3>
+    <ol>
+        <li>HTML-продвинутый</li>
+        <li>CSS-начальный</li>
+        <li>JavaScript-планирую изучить</li>
+    </ol>
+    <h2>Мои проекты</h2>
+    <h3>Сайт-визитка</h3>
+    <p>Мой первый сайт, созданный на курсах</p>
+    <a href="https://nadjulia.github.io/project-usova-home-z-1/" target="_blank">Посмотреть проект</a>
+
+    <h3>Сайт пиццерии</h3>
+    <p>Учебный проект с формой заказа</p>
+    <a href="https://nadjulia.github.io/project-usova-home-z-4/" target="_blank">Посмотреть проект</a>
+
+    <h2>Форма обратной связи</h2>
+    <form action="#" method="post">
+
+        <label for="name">Ваше имя:</label><br>
+        <input id="name" type="text" placeholder="Введите ваше имя" required><br><br>
+
+        <label for="email">Ваш email:</label><br>
+        <input id="email" type="email" placeholder="example@mail.com" required><br><br>
+
+        <label for="topic">Тема сообщения:</label><br>
+        <select id="topic">
+            <option value="work">Предложение о работе</option>
+            <option value="relax">Горячие туры</option>
+            <option value="school">Мастер-классы</option>
+        </select><br><br>
+
+        <label for="message">Сообщение:</label><br>
+        <textarea id="message" rows="5" placeholder="Напишите ваше сообщение..."></textarea><br><br>
+
+        <input id="new" type="checkbox" checked>
+        <label for="new">Хочу получать новости о новых проектах</label><br><br>
+        
+        <p>Срочность:</p>
+
+        <input type="radio" id="no_duration" name="duration" valie="no_duration" checked>
+        <label for="no_duration">Не срочно</label>
+
+        <input type="radio" id="yes_duration" name="duration" value="yes_duration">
+        <label for="yes_duration">Срочно</label><br><br>
+
+        <button type="submit">Отправить сообщение</button>
+
+        <button type="reset">Очистить форму</button>
+
+    </form>
+
+</body>
+</html>
